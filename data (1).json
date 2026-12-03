@@ -1,0 +1,10 @@
+{
+ "settings": {
+  "modal": 10000000,
+  "feeBuy": 0,
+  "feeSell": 0,
+  "sessionClose": "17:00",
+  "updatedAt": null
+ },
+ "trades": []
+}
